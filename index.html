@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michele Love Cake </title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --rosa:#d63384;
+    --rosa-escuro:#b0256b;
+    --bege:#fff8f2;
+    --cinza:#6c757d;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:var(--bege);
+    color:#333;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:0 2rem;
+}
+
+/* HEADER */
+header{
+    background:#fff;
+    box-shadow:0 3px 15px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:100;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1.5rem 0;
+}
+
+.logo{
+    font-family:'Playfair Display',serif;
+    font-size:2rem;
+    color:var(--rosa);
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:2rem;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+}
+
+.nav-links a:hover{
+    color:var(--rosa);
+}
+
+/* HERO */
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+    url('https://files.catbox.moe/lcbp4s.jpeg') center/cover;
+    color:#fff;
+    text-align:center;
+    padding:7rem 0;
+}
+
+.hero h1{
+    font-family:'Playfair Display',serif;
+    font-size:clamp(2.8rem,6vw,4rem);
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:2rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:1rem 2.5rem;
+    background:var(--rosa);
+    color:#fff;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:var(--rosa-escuro);
+    transform:translateY(-3px);
+}
+
+section{
+    padding:5rem 0;
+}
+
+h2{
+    font-family:'Playfair Display',serif;
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:2rem;
+    color:var(--rosa);
+}
+
+/* FOTO SOBRE MICHELE */
+.foto-michele{
+    display:flex;
+    justify-content:center;
+    margin-bottom:2rem;
+}
+
+.foto-michele img{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #fff;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+    transition:.4s;
+}
+
+.foto-michele img:hover{
+    transform:scale(1.05);
+}
+
+/* SOBRE */
+.sobre p{
+    max-width:750px;
+    margin:auto;
+    text-align:center;
+    font-size:1.1rem;
+    color:var(--cinza);
+}
+
+/* Criações */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:2rem;
+}
+
+.card{
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.card-info{
+    padding:1.5rem;
+}
+
+/* FORM */
+.form-box{
+    max-width:600px;
+    margin:auto;
+    background:#fff;
+    padding:3rem;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.05);
+}
+
+.form-group{
+    margin-bottom:1.2rem;
+}
+
+input, textarea{
+    width:100%;
+    padding:1rem;
+    border:1px solid #ddd;
+    border-radius:10px;
+    font-size:1rem;
+}
+
+input:focus, textarea:focus{
+    outline:none;
+    border-color:var(--rosa);
+}
+
+button{
+    width:100%;
+    border:none;
+    cursor:pointer;
+}
+
+footer{
+    background:var(--rosa);
+    color:#fff;
+    text-align:center;
+    padding:2rem;
+}
+
+.dev-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: opacity 0.3s ease;
+}
+
+.dev-link:hover {
+    opacity: 0.8;
+    text-decoration: underline;
+}
+
+@media(max-width:768px){
+    .nav-links{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav class="container">
+<div class="logo">Michele Love Cake</div>
+<ul class="nav-links">
+<li><a href="#home">Início</a></li>
+<li><a href="#sobre">Sobre</a></li>
+<li><a href="#portfolio">Portfólio</a></li>
+<li><a href="#contato">Orçamento</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="container">
+<h1>Bolos que Transformam Momentos</h1>
+<p>Confeitaria artesanal em Cruz das Almas - BA</p>
+<a href="https://instagram.com/michelelovecake" target="_blank" class="btn">
+Ver no Instagram
+</a>
+</div>
+</section>
+
+<!-- SOBRE MICHELE COM FOTO EM CIMA -->
+<section class="sobre" id="sobre">
+<div class="container">
+
+<div class="foto-michele">
+<img src="https://files.catbox.moe/smo3gk.jpeg" alt="Michele">
+</div>
+
+<h2>Sobre mim</h2>
+
+<p>
+Confeiteira apaixonada por criar bolos únicos para momentos especiais.
+Cada doce é preparado de forma artesanal, com ingredientes selecionados,
+técnica apurada e acabamento impecável.
+</p>
+
+</div>
+</section>
+
+<section id="portfolio">
+<div class="container">
+<h2>Criações</h2>
+
+<div class="grid">
+<div class="card">
+<img src="https://files.catbox.moe/yjdb2j.jpeg">
+<div class="card-info">
+<h3>Bolos Personalizados</h3>
+<p>Cada detalhe pensado para contar a sua história em forma de bolo.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://files.catbox.moe/1w2a2t.jpeg">
+<div class="card-info">
+<h3>Kit Festa</h3>
+<p>Tudo pronto para encantar seus convidados, sem preocupação e com muito sabor!</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://files.catbox.moe/4suycq.jpeg">
+<div class="card-info">
+<h3>Doces</h3>
+<p>O toque final perfeito para tornar sua celebração ainda mais especial.</p>
+</div>
+</div>
+
+<div class="card">
+<img src="https://files.catbox.moe/nghr1a.jpeg">
+<div class="card-info">
+<h3>Tortas</h3>
+<p>Delicadeza e sabor incomparáveis.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contato">
+<div class="container">
+<h2>Solicitar Orçamento</h2>
+
+<form class="form-box" id="orcamentoForm">
+<div class="form-group">
+<input type="text" id="nome" placeholder="Seu nome" required>
+</div>
+<div class="form-group">
+<input type="text" id="evento" placeholder="Tipo de evento e data" required>
+</div>
+<div class="form-group">
+<textarea id="detalhes" rows="4" placeholder="Descreva o bolo desejado..." required></textarea>
+</div>
+<button type="submit" class="btn">
+Enviar Pedido via WhatsApp
+</button>
+</form>
+
+</div>
+</section>
+
+<footer>
+    <div class="container">
+        <p>
+            Michele Love Cake © 2026 | Cruz das Almas - BA <br>
+            Desenvolvido por: 
+            <a href="https://instagram.com/maria_mfcosta" target="_blank" class="dev-link">
+            @maria_mfcosta
+            </a>
+        </p>
+    </div>
+</footer>
+<script>
+document.getElementById("orcamentoForm").addEventListener("submit", function(e){
+e.preventDefault();
+
+const nome = document.getElementById("nome").value;
+const evento = document.getElementById("evento").value;
+const detalhes = document.getElementById("detalhes").value;
+
+const mensagem =
+`Olá Michele!
+Meu nome é ${nome}.
+Gostaria de um orçamento para ${evento}.
+Detalhes:
+${detalhes}`;
+
+const numero = "557592969101";
+const url = `https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`;
+
+window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
